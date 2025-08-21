@@ -1,0 +1,165 @@
+JavaScript + HTML + CSS Combined Interview Questions
+Interactive Components (1-30)
+
+1. Create a responsive image carousel with touch/swipe support.
+2. Build a multi-level dropdown navigation menu.
+3. Implement a floating action button with expanding sub-actions.
+4. Create a draggable modal dialog with resize functionality.
+5. Build a sticky header that changes style on scroll.
+6. Implement a parallax scrolling effect with multiple layers.
+7. Create a responsive grid layout with drag-and-drop reordering.
+8. Build a animated hamburger menu that transforms to X.
+9. Implement a progress stepper with validation.
+10. Create a collapsible sidebar with smooth animations.
+11. Build a custom select dropdown with search functionality.
+12. Implement a range slider with dual handles.
+13. Create a floating notification system with animations.
+14. Build a responsive card layout with flip animations.
+15. Implement a zoom-in image gallery with lightbox.
+16. Create a animated loading spinner with customizable styles.
+17. Build a sticky notes application with drag functionality.
+18. Implement a tree view component with expand/collapse.
+19. Create a responsive timeline with alternating layout.
+20. Build a tabbed interface with dynamic content loading.
+21. Implement a custom checkbox with indeterminate state.
+22. Create a animated progress bar with milestones.
+23. Build a context menu that appears on right-click.
+24. Implement a sortable list with smooth animations.
+25. Create a responsive pricing table with highlight effects.
+26. Build a image comparison slider (before/after).
+27. Implement a animated counter that counts up on scroll.
+28. Create a responsive masonry layout.
+29. Build a custom radio button group with animations.
+30. Implement a floating labels form with validation.
+
+Layout & Responsive Design (31-60)
+
+31. Create a holy grail layout using CSS Grid.
+32. Build a responsive dashboard with multiple widgets.
+33. Implement a flexible card-based layout system.
+34. Create a responsive gallery with different aspect ratios.
+35. Build a newspaper-style multi-column layout.
+36. Implement a responsive navigation with off-canvas menu.
+37. Create a Pinterest-style masonry grid.
+38. Build a responsive email template layout.
+39. Implement a flexible form layout system.
+40. Create a responsive pricing comparison table.
+41. Build a magazine-style article layout.
+42. Implement a responsive admin panel layout.
+43. Create a mobile-first responsive website layout.
+44. Build a flexible component library layout system.
+45. Implement a responsive landing page with hero section.
+46. Create a blog layout with sidebar and comments.
+47. Build a responsive portfolio showcase layout.
+48. Implement a flexible e-commerce product layout.
+49. Create a responsive team page with member cards.
+50. Build a event listing layout with filters.
+51. Implement a responsive FAQ accordion layout.
+52. Create a services showcase with hover effects.
+53. Build a responsive testimonials slider layout.
+54. Implement a contact page with interactive map.
+55. Create a responsive gallery with category filters.
+56. Build a course catalog with search and filters.
+57. Implement a responsive restaurant menu layout.
+58. Create a job listings page with advanced filters.
+59. Build a responsive news website layout.
+60. Implement a real estate listings layout.
+
+Advanced Interactions (61-90)
+
+61. Build a drag-and-drop kanban board.
+62. Create a virtual keyboard with click and hover effects.
+63. Implement a drawing canvas with different tools.
+64. Build a spreadsheet-like data grid.
+65. Create a real-time collaborative whiteboard.
+66. Implement a code editor with syntax highlighting.
+67. Build a interactive data visualization dashboard.
+68. Create a game using canvas and animations.
+69. Implement a music player with visualizations.
+70. Build a interactive floor plan viewer.
+71. Create a photo editor with filters and effects.
+72. Implement a 3D product viewer using CSS transforms.
+73. Build a interactive calendar with drag-drop events.
+74. Create a flowchart builder with connectable nodes.
+75. Implement a split-screen code/preview editor.
+76. Build a interactive quiz with animations.
+77. Create a virtual tour with 360° images.
+78. Implement a data entry form with keyboard shortcuts.
+79. Build a interactive chart with drill-down capability.
+80. Create a puzzle game with drag-and-drop pieces.
+81. Implement a virtual shopping cart with animations.
+82. Build a interactive seating chart for events.
+83. Create a habit tracker with progress visualization.
+84. Implement a expense tracker with chart integration.
+85. Build a interactive periodic table.
+86. Create a virtual piano with sound effects.
+87. Implement a memory card matching game.
+88. Build a interactive world map with data points.
+89. Create a virtual classroom with interactive elements.
+90. Implement a recipe finder with ingredient filters.
+
+Performance & Optimization (91-120)
+
+91. Build a infinite scroll list with virtual scrolling.
+92. Create a lazy-loaded image gallery with progressive enhancement.
+93. Implement a service worker for offline functionality.
+94. Build a PWA with install prompts and caching.
+95. Create a performance monitoring dashboard.
+96. Implement critical CSS loading strategy.
+97. Build a component with efficient re-rendering.
+98. Create a bundle analyzer and code splitting demo.
+99. Implement image optimization with different formats.
+100. Build a resource preloader for faster navigation.
+101. Create a memory-efficient data table for large datasets.
+102. Implement efficient DOM manipulation techniques.
+103. Build a debounced search with autocomplete.
+104. Create a throttled scroll handler for animations.
+105. Implement intersection observer for visibility tracking.
+106. Build a efficient carousel with lazy loading.
+107. Create a compressed data transfer system.
+108. Implement efficient state management for large apps.
+109. Build a caching strategy for API responses.
+110. Create a efficient event delegation system.
+111. Implement batch DOM updates for better performance.
+112. Build a memory leak prevention system.
+113. Create a efficient rendering pipeline.
+114. Implement smart component update strategies.
+115. Build a resource prioritization system.
+116. Create a efficient animation system using requestAnimationFrame.
+117. Implement smart prefetching based on user behavior.
+118. Build a component pooling system for frequent operations.
+119. Create a efficient CSS-in-JS solution.
+120. Implement adaptive loading based on device capabilities.
+
+Modern Web APIs & Features (121-150)
+
+121. Build a geolocation-based weather app.
+122. Create a camera app using getUserMedia API.
+123. Implement push notifications with service workers.
+124. Build a voice recognition search interface.
+125. Create a file system access API demo.
+126. Implement WebRTC video calling interface.
+127. Build a payment integration with Web Payments API.
+128. Create a device orientation responsive game.
+129. Implement clipboard API for copy/paste functionality.
+130. Build a background sync demo for offline actions.
+131. Create a web share API integration.
+132. Implement IndexedDB for complex data storage.
+133. Build a WebGL-based data visualization.
+134. Create a screen capture API demo.
+135. Implement Web Workers for heavy computations.
+136. Build a WebAssembly integration example.
+137. Create a Bluetooth API device connection demo.
+138. Implement Web Locks API for resource coordination.
+139. Build a Broadcast Channel API messaging system.
+140. Create a ResizeObserver-based responsive components.
+141. Implement MutationObserver for DOM change tracking.
+142. Build a PerformanceObserver monitoring system.
+143. Create a Web Animations API showcase.
+144. Implement Custom Elements (Web Components).
+145. Build a Shadow DOM encapsulation example.
+146. Create a ES6 Modules dynamic import system.
+147. Implement Proxy-based reactive system.
+148. Build a WeakMap-based memory management system.
+149. Create a BigInt calculator for large numbers.
+150. Implement Temporal API date/time operations.

@@ -1,0 +1,115 @@
+JavaScript Strings Interview Questions
+Basic String Operations (1-25)
+
+1. Write a function to reverse a string without using built-in reverse method.
+
+2. Check if a string is a palindrome.
+
+3. Count the number of vowels in a string.
+
+4. Remove all whitespaces from a string.
+5. Convert the first letter of each word to uppercase.
+6. Find the longest word in a sentence.
+7. Count occurrences of a specific character in a string.
+8. Replace all occurrences of a substring with another substring.
+9. Check if two strings are anagrams.
+10. Remove duplicate characters from a string.
+11. Find the first non-repeating character in a string.
+12. Convert a string to camelCase.
+13. Convert camelCase string to snake_case.
+14. Truncate a string to a specific length and add "..." if needed.
+15. Check if a string contains only alphabetic characters.
+16. Extract all numbers from a string.
+17. Check if a string starts with a vowel.
+18. Count the number of words in a string.
+19. Reverse words in a sentence while keeping word order.
+20. Remove all non-alphanumeric characters from a string.
+21. Check if a string is a valid email format.
+22. Find the most frequent character in a string.
+23. Convert a string to Title Case.
+24. Check if a string contains balanced parentheses.
+25. Generate all permutations of a string.
+
+String Manipulation & Parsing (26-50)
+
+26. Parse a CSV string into an array of objects.
+27. Extract domain name from an email address.
+28. Validate a phone number format.
+29. Convert Roman numerals to decimal numbers.
+30. Implement a simple template string replacer.
+31. Parse query parameters from a URL string.
+32. Convert a string to kebab-case.
+33. Find all palindromic substrings in a string.
+34. Implement string compression (e.g., "aabcccccaaa" → "a2b1c5a3").
+35. Check if a string follows a specific pattern.
+36. Extract hashtags from a social media post.
+37. Validate password strength based on criteria.
+38. Convert markdown bold syntax to HTML.
+39. Find the longest common prefix of an array of strings.
+40. Implement a function to escape HTML characters.
+41. Parse a mathematical expression string.
+42. Convert time string to 24-hour format.
+43. Extract file extension from a filename.
+44. Validate credit card number using Luhn algorithm.
+45. Convert snake_case to PascalCase.
+46. Find all unique substrings of a string.
+47. Implement a basic string tokenizer.
+48. Check if a string is a valid JSON format.
+49. Convert relative path to absolute path.
+50. Implement string similarity comparison.
+
+Advanced String Algorithms (51-75)
+
+51. Implement KMP string matching algorithm.
+52. Find the longest repeating subsequence in a string.
+53. Check if string can be rearranged to form a palindrome.
+54. Implement Rabin-Karp string search algorithm.
+55. Find the minimum window substring containing all characters.
+56. Implement a trie data structure for string storage.
+57. Find the longest common subsequence between two strings.
+58. Check if one string is a rotation of another.
+59. Implement string edit distance (Levenshtein distance).
+60. Find all anagram groups in an array of strings.
+61. Implement a string deduplication algorithm.
+62. Find the shortest superstring that contains all given strings.
+63. Check if a string can be segmented into dictionary words.
+64. Implement wildcard pattern matching (* and ?).
+65. Find the lexicographically smallest string after k swaps.
+66. Implement string compression using run-length encoding.
+67. Find the longest substring without repeating characters.
+68. Check if strings can be made equal by swapping characters.
+69. Find the minimum number of insertions to make palindrome.
+70. Implement Boyer-Moore string search algorithm.
+71. Find all permutations of a pattern in a string.
+72. Check if a string follows the format of a regular expression.
+73. Find the longest palindromic substring.
+74. Implement string hashing for duplicate detection.
+75. Find the minimum edit operations to transform one string to another.
+
+String Edge Cases & Performance (76-100)
+
+76. Handle Unicode characters in string operations.
+77. Implement efficient string reversal for very large strings.
+78. Optimize string concatenation for performance.
+79. Handle null and undefined string inputs gracefully.
+80. Implement case-insensitive string comparison.
+81. Deal with leading and trailing whitespace variations.
+82. Handle special characters in string validation.
+83. Implement memory-efficient string operations.
+84. Handle multi-language string sorting.
+85. Optimize string search for multiple patterns.
+86. Implement string pooling for memory optimization.
+87. Handle emoji and special Unicode in string operations.
+88. Create a string builder class for efficient concatenation.
+89. Implement lazy string evaluation for performance.
+90. Handle very long strings without performance degradation.
+91. Implement string interning for duplicate management.
+92. Handle different encoding formats (UTF-8, UTF-16).
+93. Optimize string hashing for hash table implementations.
+94. Implement string streaming for large text processing.
+95. Handle circular references in string operations.
+96. Create efficient string splitting for large datasets.
+97. Implement string caching strategies.
+98. Handle concurrent string operations safely.
+99. Optimize regular expression usage in string processing.
+100. Implement cross-platform string handling considerations.

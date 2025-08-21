@@ -1,0 +1,112 @@
+JavaScript Arrays Interview Questions
+Basic Array Operations (1-25)
+
+1. Find the maximum and minimum elements in an array.
+2. Reverse an array in place without using built-in methods.
+3. Remove duplicates from an array.
+4. Find the second largest element in an array.
+5. Check if an array is sorted in ascending order.
+6. Merge two sorted arrays into one sorted array.
+7. Find the intersection of two arrays.
+8. Rotate an array to the right by k positions.
+9. Find all pairs in an array that sum to a target value.
+10. Move all zeros to the end of the array.
+11. Find the missing number in an array of consecutive integers.
+12. Check if an array contains a duplicate.
+13. Find the majority element (appears more than n/2 times).
+14. Implement binary search on a sorted array.
+15. Find the peak element in an array.
+16. Calculate the product of all elements except the current one.
+17. Find the longest consecutive sequence in an array.
+18. Implement bubble sort algorithm.
+19. Find the Kth largest element in an array.
+20. Check if two arrays are equal.
+21. Flatten a nested array.
+22. Find the union of two arrays.
+23. Count inversions in an array.
+24. Find the equilibrium index of an array.
+25. Implement selection sort algorithm.
+
+Array Manipulation & Transformation (26-50)
+
+26. Group array elements by a specific property.
+27. Chunk an array into smaller arrays of specified size.
+28. Implement array shuffle algorithm.
+29. Find all subarrays with a given sum.
+30. Create a function to deep clone an array.
+31. Implement array intersection with multiple arrays.
+32. Find the most frequent element in an array.
+33. Rotate a 2D array (matrix) 90 degrees clockwise.
+34. Implement insertion sort algorithm.
+35. Find all unique triplets that sum to zero.
+36. Merge overlapping intervals in an array.
+37. Find the contiguous subarray with maximum sum.
+38. Implement counting sort algorithm.
+39. Find all permutations of an array.
+40. Check if an array can be divided into pairs with equal sum.
+41. Find the longest increasing subsequence.
+42. Implement radix sort algorithm.
+43. Find the median of two sorted arrays.
+44. Rearrange array in alternating positive and negative items.
+45. Find the maximum difference between two elements.
+46. Implement merge sort algorithm.
+47. Find all combinations of array elements.
+48. Check if array elements can form an arithmetic progression.
+49. Find the maximum product subarray.
+50. Implement heap sort algorithm.
+
+Advanced Array Algorithms (51-75)
+
+51. Find the shortest unsorted continuous subarray.
+52. Implement quick sort algorithm with optimization.
+53. Find the number of smaller elements after self.
+54. Solve the trapping rainwater problem.
+55. Find the maximum sum of k non-adjacent elements.
+56. Implement Boyer-Moore majority vote algorithm.
+57. Find the longest common subsequence in arrays.
+58. Solve the container with most water problem.
+59. Find all possible subsets (power set) of an array.
+60. Implement sliding window maximum.
+61. Find the minimum number of platforms needed.
+62. Solve the jump game problem.
+63. Find the largest rectangle in histogram.
+64. Implement next greater element algorithm.
+65. Find the maximum sum path in a matrix.
+66. Solve the coin change problem using arrays.
+67. Find the longest bitonic subsequence.
+68. Implement Dutch national flag algorithm.
+69. Find the minimum window containing all elements.
+70. Solve the best time to buy and sell stock.
+71. Find the maximum length of pair chain.
+72. Implement topological sort using arrays.
+73. Find the longest arithmetic progression.
+74. Solve the maximum sum circular subarray.
+75. Find the number of inversions using merge sort.
+
+Array Edge Cases & Performance (76-100)
+
+76. Handle sparse arrays efficiently.
+77. Implement memory-efficient array operations for large datasets.
+78. Handle null and undefined values in array operations.
+79. Optimize array searching for very large arrays.
+80. Implement concurrent array processing.
+81. Handle floating-point precision in array calculations.
+82. Optimize array sorting for different data types.
+83. Implement lazy evaluation for array operations.
+84. Handle circular arrays and operations.
+85. Optimize memory usage in array manipulations.
+86. Implement array streaming for large datasets.
+87. Handle array operations with custom comparison functions.
+88. Optimize array deduplication for large datasets.
+89. Implement array compression techniques.
+90. Handle multi-dimensional array operations efficiently.
+91. Optimize array flattening for deeply nested arrays.
+92. Implement array caching strategies.
+93. Handle array operations with different numeric types.
+94. Optimize array iteration patterns.
+95. Implement array pooling for memory management.
+96. Handle array operations in different environments.
+97. Optimize array filtering and mapping chains.
+98. Implement array persistence techniques.
+99. Handle array operations with async data.
+100. Optimize array serialization and deserialization.
