@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <!-- ✅ Added viewport meta tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Boot Topics (Master List)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f7f9fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 90%;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            padding: 32px 40px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 32px;
+            font-size: 2.2em;
+        }
+        .topic {
+            margin-bottom: 28px;
+        }
+        .topic-title {
+            font-size: 1.25em;
+            color: #2980b9;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        ul {
+            margin: 0 0 0 18px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 7px;
+            color: #444;
+            line-height: 1.6;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 16px 8px;
+            }
+            h1 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Spring Boot Topics (Master List)</h1>
+        <div class="topic">
+            <div class="topic-title">1. Spring Boot Basics</div>
+            <ul>
+                <li>What is Spring Framework vs Spring Boot</li>
+                <li>Features of Spring Boot (Auto-configuration, Starter dependencies, Embedded Server)</li>
+                <li>Spring Boot Project Structure</li>
+                <li>Creating Spring Boot Project (Spring Initializr, CLI, IDE)</li>
+                <li>Main Class &amp; @SpringBootApplication annotation</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">2. Dependency Injection &amp; Spring Core</div>
+            <ul>
+                <li>Inversion of Control (IoC)</li>
+                <li>Beans &amp; Bean Lifecycle</li>
+                <li>Dependency Injection (Constructor, Setter, Field injection)</li>
+                <li>@Component, @Service, @Repository, @Controller</li>
+                <li>@Autowired &amp; @Qualifier</li>
+                <li>@Configuration, @Bean</li>
+                <li>ApplicationContext vs BeanFactory</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">3. Spring Boot Annotations</div>
+            <ul>
+                <li>Core: @Component, @Autowired, @Bean, @Configuration</li>
+                <li>REST: @RestController, @GetMapping, @PostMapping, @PutMapping, @DeleteMapping, @RequestMapping</li>
+                <li>Request Handling: @RequestParam, @PathVariable, @RequestBody, @ResponseBody, @ResponseStatus</li>
+                <li>Validation: @Valid, @NotNull, @Size, etc.</li>
+                <li>Other: @Value, @PropertySource, @Profile</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">4. Spring Boot Configuration</div>
+            <ul>
+                <li>application.properties vs application.yml</li>
+                <li>Externalized Configuration</li>
+                <li>Profiles (@Profile)</li>
+                <li>Environment variables &amp; Command-line arguments</li>
+                <li>Type-safe Configuration (@ConfigurationProperties)</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">5. Spring Boot REST API Development</div>
+            <ul>
+                <li>Creating REST Controllers</li>
+                <li>Returning JSON &amp; XML (Jackson)</li>
+                <li>Request/Response handling</li>
+                <li>Exception Handling (@ControllerAdvice, @ExceptionHandler)</li>
+                <li>Global error handling</li>
+                <li>ResponseEntity &amp; ApiResponse patterns</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">6. Data Access with Spring Boot</div>
+            <ul>
+                <li>Spring JDBC Template</li>
+                <li>JPA &amp; Hibernate (ORM basics)</li>
+                <li>Spring Data JPA</li>
+                <li>@Entity, @Id, @GeneratedValue</li>
+                <li>@Table, @Column</li>
+                <li>Relationships (@OneToOne, @OneToMany, @ManyToMany)</li>
+                <li>Fetch types (EAGER vs LAZY)</li>
+                <li>Cascade types</li>
+                <li>Repositories (CrudRepository, JpaRepository, PagingAndSortingRepository)</li>
+                <li>Derived Query Methods</li>
+                <li>JPQL &amp; Native Queries</li>
+                <li>Criteria API</li>
+                <li>Transactions (@Transactional)</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">7. MySQL with Spring Boot</div>
+            <ul>
+                <li>Connecting Spring Boot with MySQL (application.properties)</li>
+                <li>Datasource Configuration</li>
+                <li>Connection Pooling (HikariCP)</li>
+                <li>Schema Generation (ddl-auto)</li>
+                <li>Database Initialization (schema.sql, data.sql)</li>
+                <li>Flyway / Liquibase for Database Migration</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">8. Validation &amp; Exception Handling</div>
+            <ul>
+                <li>Hibernate Validator (@Valid)</li>
+                <li>Custom Validation Annotations</li>
+                <li>BindingResult usage</li>
+                <li>Centralized Exception Handling (@RestControllerAdvice)</li>
+                <li>Custom Exceptions</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">9. Spring Boot Security</div>
+            <ul>
+                <li>Basics of Spring Security</li>
+                <li>Authentication vs Authorization</li>
+                <li>In-Memory Authentication</li>
+                <li>Database Authentication (UserDetailsService, PasswordEncoder)</li>
+                <li>JWT (JSON Web Token) Authentication</li>
+                <li>OAuth2 Basics</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">10. Spring Boot Advanced Features</div>
+            <ul>
+                <li>AOP (Aspect-Oriented Programming)</li>
+                <li>@Aspect, @Before, @After, @Around</li>
+                <li>Actuator (Health, Metrics, Custom Endpoints)</li>
+                <li>Logging (Slf4j, Logback, Log4j2)</li>
+                <li>Caching (@Cacheable, @CacheEvict, Redis integration)</li>
+                <li>Asynchronous Processing (@Async, Future, CompletableFuture)</li>
+                <li>Scheduling (@Scheduled)</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">11. Spring Boot Testing</div>
+            <ul>
+                <li>Unit Testing with JUnit &amp; Mockito</li>
+                <li>Integration Testing (@SpringBootTest)</li>
+                <li>MockMvc for REST API Testing</li>
+                <li>Testcontainers (DB testing with Docker)</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">12. Spring Boot Microservices (Advanced)</div>
+            <ul>
+                <li>REST Communication (Feign Client, RestTemplate, WebClient)</li>
+                <li>Service Discovery (Eureka)</li>
+                <li>API Gateway (Spring Cloud Gateway)</li>
+                <li>Load Balancing (Ribbon, Spring Cloud LoadBalancer)</li>
+                <li>Centralized Config (Spring Cloud Config)</li>
+                <li>Circuit Breaker (Resilience4j)</li>
+                <li>Distributed Tracing (Zipkin, Sleuth)</li>
+            </ul>
+        </div>
+        <div class="topic">
+            <div class="topic-title">13. Deployment &amp; Production</div>
+            <ul>
+                <li>Packaging (Jar, War)</li>
+                <li>Running Spring Boot Apps (CLI, Docker)</li>
+                <li>Externalized Config for different environments</li>
+                <li>Monitoring with Actuator + Prometheus + Grafana</li>
+                <li>CI/CD integration basics</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
